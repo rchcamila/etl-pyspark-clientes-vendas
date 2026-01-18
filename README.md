@@ -4,7 +4,7 @@ Este projeto implementa um pipeline de ETL (Extract, Transform, Load) utilizando
 
 ## Estrutura do Projeto    
 
-ETL-PYSPARK-CLIENTES-VENDAS/
+ETL-PYSPARK-CLIENTES-VENDAS/  
 │
 ├── src/  
 │   └── etl.py  
